@@ -6,10 +6,13 @@ character = load_image('sprites_sheets.png') # 스프라이트 시트 추가
 
 # 기능 구현 부분
 def walk():
-    clear_canvas()
-    character.clip_draw(0, 400, 100, 100, 400, 300)
-    update_canvas()
-
+    frame = 0
+    for i in range(6):
+        clear_canvas()
+        character.clip_draw(frame * 100, 409, 95, 95, 400, 300, 300, 300)
+        frame += 1
+        update_canvas()
+        delay(0.1)
     pass
 
 
