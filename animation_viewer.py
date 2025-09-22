@@ -39,14 +39,17 @@ def punch():
 
 
 def die():
+    clear_canvas()
+    character.clip_draw(0, 20, 95, 95, 400, 300, 300, 300)
+    update_canvas()
     pass
 
 
 while True:
     # walk()
     # fight_ready()
-    punch()
-    #die()
+    # punch()
+    die()
     #pass
 
 close_canvas()
