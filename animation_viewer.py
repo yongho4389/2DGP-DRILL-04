@@ -17,9 +17,13 @@ def walk():
 
 
 def fight_ready():
-    clear_canvas()
-    character.clip_draw(0, 505, 95, 95, 400, 300, 300, 300)
-    update_canvas()
+    frame = 0
+    for i in range(8):
+        clear_canvas()
+        character.clip_draw(frame * 100, 505, 95, 95, 400, 300, 300, 300)
+        frame += 1
+        update_canvas()
+        delay(0.1)
     pass
 
 
