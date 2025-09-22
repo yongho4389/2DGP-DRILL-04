@@ -17,6 +17,9 @@ def walk():
 
 
 def fight_ready():
+    clear_canvas()
+    character.clip_draw(0, 505, 95, 95, 400, 300, 300, 300)
+    update_canvas()
     pass
 
 
@@ -29,8 +32,8 @@ def die():
 
 
 while True:
-    walk()
-    #fight_ready()
+    # walk()
+    fight_ready()
     #punch()
     #die()
     #pass
