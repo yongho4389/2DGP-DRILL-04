@@ -50,10 +50,14 @@ def die():
 
 
 while True:
-    # walk()
-    # fight_ready()
-    # punch()
+    walk()
+    delay(1)
+    fight_ready()
+    delay(1)
+    punch()
+    delay(1)
     die()
+    delay(1)
     #pass
 
 close_canvas()
