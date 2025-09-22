@@ -50,13 +50,17 @@ def die():
 
 
 while True:
-    walk()
+    for i in range(5):
+        walk()
     delay(1)
-    fight_ready()
+    for i in range(5):
+        fight_ready()
     delay(1)
-    punch()
+    for i in range(5):
+        punch()
     delay(1)
-    die()
+    for i in range(5):
+        die()
     delay(1)
     #pass
 
